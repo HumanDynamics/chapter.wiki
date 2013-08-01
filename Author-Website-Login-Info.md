@@ -1,22 +1,22 @@
+
 Check out this website to keep track of the content and framework being used by other authors and editors of the book.
+Below is the login info for the authors website:   
 
-Below is the login info for the authors website: 
-
----------- Forwarded message ----------
-From: Alex `Sandy' Pentland <sandy@media.mit.edu>
-Date: Wed, Jul 24, 2013 at 12:17 PM
-Subject: Fwd: Gentle Reminder- CUSP Book
-To: Dazza Greenwood <dazza@civics.com>, Thomas Hardjono <hardjono@mit.edu>, Yves-Alexandre de Montjoye <yvesalexandre@demontjoye.com>, Arek <arek.stopczynski@gmail.com>
-
+---------- Forwarded message ----------  
+From: Alex `Sandy' Pentland <sandy@media.mit.edu>  
+Date: Wed, Jul 24, 2013 at 12:17 PM  
+Subject: Fwd: Gentle Reminder- CUSP Book  
+To: Dazza Greenwood <dazza@civics.com>, Thomas Hardjono <hardjono@mit.edu>, Yves-Alexandre de Montjoye <yvesalexandre@demontjoye.com>, Arek <arek.stopczynski@gmail.com>  
+  
 
 fyi.  apparently they like to advertise things by the senior author....we can clarify roles in the text
+  
 
-
--------- Original Message --------
-Subject:  Gentle Reminder- CUSP Book
-Date:	Wed, 24 Jul 2013 11:10:25 -0400
-From:	Danielle Francois <danielle.francois@nyu.edu>
-To:	pentland@media.mit.edu
+-------- Original Message --------  
+Subject:  Gentle Reminder- CUSP Book  
+Date:	Wed, 24 Jul 2013 11:10:25 -0400  
+From:	Danielle Francois <danielle.francois@nyu.edu>  
+To:	pentland@media.mit.edu  
 
 Dear Alex,
  
