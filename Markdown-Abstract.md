@@ -1,6 +1,6 @@
 # The Operational Framework: Institutional Controls  
 
-Daniel “Dazza” Greenwood, Thomas Hardjono, Brian Sweatt, Arek Stopczynski, Yves-Alexandre de Montjoye, Alex “Sandy” Pentland
+Daniel “Dazza” Greenwood, Thomas Hardjono, Brian Sweatt, Arek Stopczynski, Yves-Alexandre de Montjoye and Alex “Sandy” Pentland
 
 # Abstract
 
