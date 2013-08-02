@@ -1,4 +1,3 @@
-
 Check out this website to keep track of the content and framework being used by other authors and editors of the book.
 Below is the login info for the authors website:   
 
