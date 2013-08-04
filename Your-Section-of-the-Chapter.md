@@ -2,7 +2,7 @@ This page is to develop an overview of the key themes and sections of content fo
 
 # Chapter Sections:
 
-## The New Realities of Living in a Big Data Society
+## 1. The New Realities of Living in a Big Data Society
 
 **[Sandy?] Basic drivers and inhibitors** 
 
@@ -12,23 +12,32 @@ This page is to develop an overview of the key themes and sections of content fo
 
 > Problems and prospects for addressing re-identification of aggregate and anonymized data sets;
 
-## The New Deal on Data
+## 2. The New Deal on Data
 
 **[Sandy? Team?] Essential Elements of the New Deal of Data in the Context of Institutional Controls**  
 
 > To realize the promise and prospects of big data and avoid it’s security and confidentiality perils, a balanced set of institutional controls are needed. These institutional controls must support and reflect greater user control over personal data and also large scale interoperability for data sharing between and among institutions. Core capabilities of these controls include responsive rules-based systems governance and fine grained authorizations for distributed rights management.
 
-## Personal Data Services and The Role of openPDS 
+## 3. Personal Data Services and The Role of openPDS 
 
 **[Brian?] openPDS a exemplary implementation**  
 
 [under development]
 
-## How Can Institutional Controls Support and Reflect the New Deal on Data
+**[Thomas? Dazza?] Emerging marketplace personal data standards, services and products**
 
-**[Thomas?] Identity and User Granted Authorizations** 
+[under development]
 
-The role of personal data stores and user-centered identity **for data sharing services as key components of a broader New Deal on Data approach. From an institutional perspective, the fit of open data components, extended network systems design and cross-boundary federated infrastructures are examined as part of strategic enterprise architecture;
+## 4. How Can Institutional Controls Support and Reflect the New Deal on Data
+
+**[Thomas?] Life-Cycle Industry and Enterprise Adoption of Identity and Data Standards 
+
+The example of MIT Kerberos and Internet Trust Consortium's successfull management of the MIT Keberos open source code and standardization by and with large enterprises from a variety of economic sectors and in the public and private sectors is described.  The powerful capabilities and potential fit of this model for achieving the New Deal on Data by institutions is explored with reference to a ramp up toward initial adoption, broader migration, continued use and change management.  Synergies with longer term strategic planning and target enterprise architecture roadmaps are considered.   
+
+
+**[Dazza?]  Identity and User Granted Authorizations** 
+
+The role of personal data stores and user-centered identity for data sharing services as key components of a broader New Deal on Data approach. From an institutional perspective, the fit of open data components, extended network systems design and cross-boundary federated infrastructures are examined as part of strategic enterprise architecture;
 
 **[Dazza?] Institutional Review Boards** Evolving the approval process, concepts of informed consent, permission-based data-set reusability and new approaches to flexible longitudinal oversight for computational social science research studies 
 
