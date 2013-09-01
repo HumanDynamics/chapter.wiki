@@ -1,3 +1,0 @@
-This page is to support collaborative development of content.  The current content is at the this [corresponding Google Doc](https://docs.google.com/a/civics.com/document/d/1zLa_rQBVPwHlDKA0lwo_TVQEqzWTCS4dx-q67b7q-kY/edit) for ease of editing.  Please use the Google Doc to update sections.
-
-We can use this page to document the intent for flow and allocation of content and sections or help maintain a shared resource for other documentation related to the content.  
