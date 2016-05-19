@@ -1,4 +1,5 @@
-# Title: 6. Ethical Issues of Data Collection, Storage, and Exchange
+# Book Title: “Towards glass-box data mining for Big and Small Data”.
+## Title: 6. Ethical Issues of Data Collection, Storage, and Exchange
 
 ## Important deadlines
 * Abstract submission: March 30th, 2016
