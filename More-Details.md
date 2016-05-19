@@ -39,3 +39,38 @@ Book Co-Editors
 Tania Cerquitelli (Politecnico di Torino)
 Daniele Quercia (Bell Laboratories)
 Frank Pasquale (University of Maryland Carey School of Law)
+
+
+
+# Notes and Parking Lot
+
+
+* Call with Daniele Quercia & Tania Cerquitelli
+
+### They will do some editing on the content for us and stressed the final decision on content is up to us.  
+
+### Marketing: We could do some sort of launch party or hangout.
+
+### May Conference review is fine - they will look at what we do and give some feedback when we are ready!  
+
+* Abstract submission: March 30th, 2016
+* Book Chapter submission: September 9th, 2016
+* Review Notification: October 14th, 2016
+* Camera ready: November 30th , 2016
+
+
+### Prefer Vision to Math
+* Can Publish a Pre-Published Version (Springer not on website) and that is fine.
+* They think transparancy is needed for key algorithms (hence "glass" not "black" box).  They thought the stuff I said in Video
+### They Sent These Links:
+* http://web.mit.edu/rudin/www/home.html
+* http://web.mit.edu/rudin/www/docs/LethamRuMcMa15.pdf
+* https://medium.com/@anthonymobile/legibility-and-interpretability-in-predictive-models-of-cities-687680b39274#.9rzcn3g5v
+* https://www.google.co.uk/#tbm=vid&q=cynthia+rudin+transparency
+
+* Thinking about our conversation, I just remembered  that we have recently worked on "algorithmic regulation" in the context of airbnb in london: http://www.citylab.com/cityfixer/2016/02/london-airbnb-sharing-rights/462162/
+* the paper is here: http://researchswinger.org/publications/quattrone16airbnb.pdf
+* And this is Stephen's rebuttal to the journalist
+http://lawprofessors.typepad.com/land\_use/2016/02/citylab-features-work-integrating-transferable-sharing-rights-into-londons-response-to-the-sharing-e.html
+
+
