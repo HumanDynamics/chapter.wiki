@@ -73,4 +73,5 @@ Frank Pasquale (University of Maryland Carey School of Law)
 * And this is Stephen's rebuttal to the journalist
 http://lawprofessors.typepad.com/land\_use/2016/02/citylab-features-work-integrating-transferable-sharing-rights-into-londons-response-to-the-sharing-e.html
 
+http://dbdmg.polito.it/glass-boxDM/
 
