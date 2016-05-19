@@ -1,5 +1,0 @@
-This repository is intended to reduce the need for meetings and emails among collaborating authors of the book chapter by making good use of the functions of Git and features of GitHub for distributed version control and managing multiuser content contributions.  In addition, the use of the issues tickets and the wiki will be important to aid collaboration.  
-
-To the extent necessary to support complex formatting and other technical publishing requirements, it is expected that the final content for each key draft will be extracted from this repository and input to a LaTeX editor.  In addition, to the extent necessary, use of MS Word, Google Docs or other document types can be supported and linked to as appropriate from corresponding files in this repository.  
-
-This repository is not public due to the pre-publication phase of work and also in anticipation of the copyright restrictions that will apply to the published materials in accordance with CUSP's and the editors negotiated intellectual property agreement applicable to this book. At this time, this repository is intended for use by authors and other invited users only.  
