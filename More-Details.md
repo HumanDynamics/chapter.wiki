@@ -75,3 +75,14 @@ http://lawprofessors.typepad.com/land\_use/2016/02/citylab-features-work-integra
 
 http://dbdmg.polito.it/glass-boxDM/
 
+# Parking Lot
+
+## Call for New Deal on Data
+* http://civics.com/NewDealOnData/
+
+## Links to Relevant Resources and Stuff
+
+* http://www.datasociety.net/output/a-radical-proposal-for-putting-people-in-charge-of-their-data/
+* https://standards.ieee.org/develop/indconn/ec/ec_bios.pdf
+* http://www.atelier.net/en/trends/articles/portrait-innovator-yves-alexandre-de-montjoye-working-improve-data-privacy_436118
+
