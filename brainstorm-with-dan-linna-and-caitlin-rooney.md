@@ -7,3 +7,7 @@
 * what are algorithms precisely in the context of this chapter?  is it possible to get definite answers to a set of clear questions like in a test harness when it is being proposed.  This way people could test what the result would be if/when the proposal was a law.
 
 * executable legal specifications - we need to look at taking a page from technical specifications and testable requirements practices.  Yes!
+
+* One context is public law applicable to governmental programs (like welfare) and then laws that govern commercial activities (like UCC and consumer protection).  
+
+## The Obamacare program and law are worth looking at.
