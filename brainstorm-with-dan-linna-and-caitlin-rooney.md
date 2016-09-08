@@ -3,3 +3,7 @@
 * what are ethics?  there are existing sets of ethics that companies operate by that can identified as a benchmark.  social investing and environmental guidelines are good examples. perhaps also professional cannons of ethics can help guide us:  EG for law practice: "The Rules of Professional Responsibility" such as confidentiality, zealous representation, no conflicts of interests, full disclosure, etc.
 
 * transparency is key.  eg if an applicant for gov't benefit is denied the benefit based on application of an algorithm is there no obligation to show the code/implementation (and verification of the implementation) and the data that was used as an input.  
+
+* what are algorithms precisely in the context of this chapter?  is it possible to get definite answers to a set of clear questions like in a test harness when it is being proposed.  This way people could test what the result would be if/when the proposal was a law.
+
+* executable legal specifications - we need to look at taking a page from technical specifications and testable requirements practices.  Yes!
