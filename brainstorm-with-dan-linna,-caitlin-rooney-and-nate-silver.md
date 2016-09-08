@@ -8,6 +8,9 @@
 
 * executable legal specifications - we need to look at taking a page from technical specifications and testable requirements practices.  Yes!
 
+
+* must consider the context.  the human subjects context (common rule, helsinki accords: https://en.wikipedia.org/wiki/Common_Rule) different from legal practice ethics or other like transport.
+
 * One context is public law applicable to governmental programs (like welfare) and then laws that govern commercial activities (like UCC and consumer protection).  
 
 ## The Obamacare program and law are worth looking at.
