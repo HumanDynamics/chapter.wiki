@@ -11,3 +11,5 @@
 * One context is public law applicable to governmental programs (like welfare) and then laws that govern commercial activities (like UCC and consumer protection).  
 
 ## The Obamacare program and law are worth looking at.
+
+* Nate identified some relevant tools to help dev and test rules in context of his research in context of moderation - see: https://meta.wikimedia.org/wiki/Research:Detox 
