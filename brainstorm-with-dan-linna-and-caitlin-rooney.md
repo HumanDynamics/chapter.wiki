@@ -1,3 +1,3 @@
 * consider the value and benefit to organizations for considering ethics of data, similar to the current positive dynamic that exists for voluntary adherence to environmentally friendly practices.  EG: marketing, management of regulatory oversight, acceptable/enjoyable for employees, etc.
 
-* 
+* what are ethics?  there are existing sets of ethics that companies operate by that can identified as a benchmark.  social investing and environmental guidelines are good examples. perhaps also professional cannons of ethics can help guide us:  EG for law practice: "The Rules of Professional Responsibility" such as confidentiality, zealous representation, no conflicts of interests, full disclosure, etc.
