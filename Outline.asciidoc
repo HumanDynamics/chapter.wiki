@@ -68,4 +68,4 @@ https://www.whitehouse.gov/sites/default/files/microsites/ostp/2016_0504_data_di
 http://opalproject.org/wp-content/uploads/2016/09/OPAL-overview-note.pdf
 http://opalproject.org/wp-content/uploads/2016/09/OPAL-overview-note.pdf
 http://www.data4sdgs.org/data-roadmaps-toolbox/
-http://bdes.datasociety.net/
+http://bdes.datasociety.net/t/
