@@ -35,7 +35,7 @@
     * Fiduciary duties
     * Contracts
     * Public good (not sure how to articulate this) (e.g. according to this model, this person has a 90% chance of a heart attack, but only 5% if they get this treatment, do you tell them)
-* Are you ensuring that the data does not get out of data?
+* Are you ensuring that the data does not get out of date?
     * "There are two hard problems in computer science: cache invalidation and naming things" (http://martinfowler.com/bliki/TwoHardThings.html)
 
 #### Exchange
