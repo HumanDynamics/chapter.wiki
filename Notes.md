@@ -147,4 +147,176 @@ FTC-BigData-Inclusion-Page44-3
 FTC-BigData-Inclusion-Page44-4
 {Research-Considerations} Consider whether fairness and ethical considerations advise against using big data in certain circumstances. Consider further whether you can use big data in ways that advance opportunities for previously underrepresented populations.
 
+## https://www.whitehouse.gov/sites/default/files/docs/big_data_privacy_report_may_1_2014.pdf
+### cover letter
+- living during revolution [fluff]
+- big data has risks and benefits
+    - risks [problem]
+        - increase government power, but in a bad way
+        - ignore civil rights [civil-rights]
+        - damage privacy protection [privacy]
+    - benefits
+        - accountability
+        - new opportunities [benefit]
 
+- p.1
+    - data is old [pre-big-data]
+        - censuses and crop yields from 1000s of years ago
+    - data helps people [benefit]
+    - more data now than before [big]
+- p.2
+    - lots of data [volume] [metric]
+        - 1.8 zettabytes of data created according to 2011 study 
+            - this figure is silly, don't use it
+        - 500 million photos uploaded every day
+        - 200 hours of video every minute
+        - $4 trillion invested in "hardware, software, talent, and services" (what??)
+    - will have even more soon
+    - internet of things happening
+- p.3
+    - what does big data mean? (cont. form p.2) [benefit]
+        - big
+        - complex
+        - distributed
+        - useful [duh]
+    - who owns data? [privacy]
+        - property?
+        - public resource?
+        - "expression of individual liberty"?
+- p.4
+    - what is different about big data? [big-data] [new]
+        - "3 vs" [fluff]
+            - volume
+            - variety
+            - volume
+        - "traditional modes of data capture and analysis are insufficient" [quote] [problem] [new]
+        - more sources and formats [format]
+        - some data "born digital" [collection]
+            - email, gps, web browsing
+        - some data "born analog" [collection]
+            - photos, sound, video
+        - "data fusion" - hey look, you can combine data sources! [fluff] [egregious-fluff]
+- p. 5
+    - sources of big data [format] [big-data]
+        - "the sources and formats of data continue to grow in variety and complexity. a partial list of sources includes the public web; social media; mobile applications; federal, state and local records and databases; commercial databases that aggregate individual data from a spectrum of commercial transactions and public records; geospatial data; surveys; and traditional offline documents scanned by optical character recognition into electronic form. the advent of the more internet-enabled devices and sensors expands the capacity to collect data from physical entities, including sensors and radio-frequency identification (rfid) chips. personal location data can come from gps chips, cell-tower triangulation of mobile devices, mapping of wireless networks, and in-person payments." [quote]
+    - analysis faster, more real-time [analysis]
+- p. 6
+    - big data use examples [benefits]
+        - sensors on trucks for repair
+        - fraud detection
+        - military applications
+        - medical analysis
+        - electricity grids
+        - agriculture productivity
+        - epidemiology
+        - "among other applications"
+    - needle in haystack analysis now feasible [benefit] [analysis]
+- p.7
+    - need the haystack to find the needle [problem] [privacy] [storage]
+        - for statistical significance you need lots of samples. who knew [james-comment]
+    - invalid / random patterns [problem] [analysis]
+    - personalization
+        - one of the big benefits of big data [james-comment]
+        - can introduce subtle / not-subtle discrimination [problem] [civil-rights]
+- p.8
+    - personalization cont.
+        - "another concern is that big data technology could assign people to ideologically or culturally segregated enclaves known as “filter bubbles” that effectively prevent them from encountering information that challenges their biases or assumptions." [quote] [problem]
+        - people often can't twiddle the knobs on their filter bubbles [problem] [privacy] [access]
+    - de-identification and re-identification [storage] [privacy]
+        - anonymize data to protect people!
+        - ...except that doesn't always work
+        - "many technologists are of the view that de-identification of data as a means of protecting individual privacy is, at best, a limited proposition." [quote]
+- p.9
+    - the persistence of data (cont.) [storage] [privacy]
+        - data control was easy - know where your papers are [pre-big-data]
+        - data now permanent [new]
+        - others control your data [new] [problem]
+        - data much less private and secure [problem] [privacy]
+- p.10
+    -  obama: "it is not enough for leaders to say: trust us, we won’t abuse the data we collect." [quote]
+    - individual privacy not only concern [problem] [privacy]
+    - opaque discrimination a serious problem [opaque] [problem]
+    - problems not unsolvable, but difficult [solution] [except-not-really]
+    - can use big data to advance social good, and support "core values" (???)
+- p.11
+    - obama administration good at transparency [transparency]
+    - transparency is good
+- p.12 - p.13
+    - no, seriously, obama is all about that transparency
+    - open data initiative & data.gov
+- p.14
+    - my data initiatives
+        - blue button (veteran medical records)
+        - get transcript (irs transcripts)
+        - green button (electric utility data)
+        - mystudentdata (federal student loans)
+        - all good steps, but also badly engineered and hard to use [james-comment]
+- p.15
+    - "data to knowledge to action"
+        - lots of money spent on federal data research
+    - privacy common law developed early 20th century [privacy] [law]
+- p.16
+    - privacy precedent [law] [pre-big-data]
+        - olmstead v. us 1928 - wiretaps allowed
+        - katz v. us 1967 - wiretaps not allowed without warrant
+    - privacy is "complex of four" torts for lawsuits [privacy] [law] [pre-big-data] [quote] "
+        1. intrusion upon a person's seclusion or solitude, or into his private affairs.
+        2. public disclosure of embarrassing private facts about an individual.
+        3. publicity placing one in a false light in the public eye.
+        4. appropriation of one's likeness for the advantage of another."
+- p.17
+    - "complex of four" insufficient in modern marketplace [law] [problem]
+    - fair information practice principles [privacy] [best-practice] 
+        - from department of health, education, and welfare report in 1973
+        - basic protections for personal data
+    - other countries passed privacy laws [law] [privacy]
+    - e.u. top-down, u.s. sector-by-sector [law] [privacy]
+- p.17
+    - sector-specific privacy law [law] [privacy]
+        - fcra 1970
+        - hipaa 1996
+        - coppa 1998 (get permission from parents online)
+    - consumer bill of rights (whitehouse 2012) [privacy] [best-practice]
+        - rights: [quote] "
+            - individual control: consumers have a right to exercise control over what personal data organizations collect from them and how they use it.
+            - transparency: consumers have a right to easily understandable information about privacy and security practices.
+            - respect for context: consumers have a right to expect that organizations will collect, use, and disclose personal data in ways that are consistent with the context in which consumers provide the data.
+            - security: consumers have a right to secure and responsible handling of personal data.
+            - access and accuracy: consumers have a right to access and correct personal data in usable formats, in a manner that is appropriate to the sensitivity of the data and the risk of adverse consequences to consumers if the data are inaccurate.
+            - focused collection: consumers have a right to reasonable limits on the personal data that companies collect and retain.
+            - accountability: consumers have a right to have personal data handled by companies with appropriate measures in place to assure they adhere to the consumer privacy bill of rights."
+- p.20
+    - cpbr focused on consumer, earlier frameworks more legalese
+    - cpbr draws on fipp
+    - companies can choose whether/how to implement cpbr
+    - privacy blueprint - "all relevant stakeholders" work together to develop "voluntary, enforceable" codes of conduct [best-practice] [solution] [except-not-really]
+    - global interoperability [interop] [privacy]
+        - need to have different systems work together
+- p.21
+    - e.u. also reforming rules [law] [best-practice]
+    - most privacy risks involve "small data", but that is changing [new]
+- p.22
+    - questions about what govt should do with data [problem]
+    - "at its core, public-sector use of big data heightens concerns about the balance of power between government and the individual. once information about citizens is compiled for a defined purpose, the temptation to use it for other purposes can be considerable, especially in times of national emergency." [quote] [power]
+	- bad things: japanese internment during wwii [pre-big-data]
+	- medical payment & affordable care act
+		- fee-for-service vs paying for better outcomes [new] [benefit]
+- p.23
+	- preventive / predictive medicine is a thing [new] [benefit]
+	- one person's data can help others [privacy] [benefit] [problem]
+	- current privacy models not good enough [problem]
+		- different, conflicting fed./state regs [law]
+- p.24
+	- big data in education
+		- integrated data collection may be able to be much, much better than mandated standardized tests [james-comment]
+		- "real-time assessment" a thing
+			- not actually big data though [james-comment]
+- p.25
+	- moocs use big data
+	- how do we protect student privacy? [privacy] [problem]
+	- private firms publish educational software [problem]
+	- protect children online [problem]
+		- new generations more scrutinized by colleges, jobs, military, parents
+		- vulnerable youth without guidance also vulnerable online
+		- "because young people are exactly that—young—they need appropriate freedoms to explore and experiment safely and without the specter of being haunted by mistakes in the future." [quote]
+		- children's online privacy protection act does some of this
