@@ -10,6 +10,7 @@ https://bigdata.fairness.io/
 https://www.whitehouse.gov/blog/2015/02/06/economics-big-data-and-differential-pricing
 https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-exclusion-understanding-issues/160106big-data-rpt.pdf
 https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-exclusion-understanding-issues/160106big-data-rpt.pdf
+http://nocookielaw.com/ - very interesting, failed privacy law
 
 ## https://www.ftc.gov/system/files/documents/public_statements/895843/151216cnikeynote.pdf
 - Lots of data being collected
