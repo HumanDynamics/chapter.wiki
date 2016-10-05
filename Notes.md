@@ -15,42 +15,45 @@ https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-ex
 http://nocookielaw.com/ - very interesting, failed privacy law
 
 ## https://www.ftc.gov/system/files/documents/public_statements/895843/151216cnikeynote.pdf
-- Lots of data being collected
-    - Harder and harder to know what is being collected, who has it, etc.
-- Data analysis capabilities improving
-    - Data is more and more actionable, for consumers and customers alike
-- Users need help dealing with volume of data
-- Transparency is important
-    - How
-        - "Just-in-time" transparency, e.g. Android permissions
-        - Broader navigation tools to help consumers understand big data world
-    - Not being transparent can be devastating
-        - Customers get suspicious and avoid product
-        - Customers get *angry*
-        - The truth will come out eventually
-- Transparency is hard
-    - UI is hard, esp. on small sensors
-        - How do customer's know they're being recorded / analyzed?
-        - Can they choose not to be?
-        - What about innocent bystanders?
-    - We should find creative ways to tell users about data collection
-    - "Centralized interfaces" e.g. for IOT homes can have privacy settings
-- Case study: credit scores
-    - Congress, FTC, and federal reserve studied credit scores, forced to be freely available
-    - Free credit scores have helped brokers, customers, etc.
-    - "Alternative scoring methods" have become popular, in all sorts of industries - loans, hiring, etc.
-    - Don't fall entirely under oversight
-    - May be too complex / specialized / technical to enforce rules about implementation, esp. federal oversight
-    - A good approach may be to study effects of systems instead, e.g. discrimination metrics on system outputs
-    - “sunlight is said to be the best of disinfectants.” http://www.brandeis.edu/legacyfund/bio.html
+- p.1
+	- Lots of data being collected [volume]
+		- Harder and harder to know what is being collected, who has it, etc. [transparency] [new]
+	- Data analysis capabilities improving [analysis] [new]
+		- Data is more and more actionable, for consumers and customers alike 
+	- Users need help dealing with volume of data [opaque]
+- p.5
+	- Transparency is important [transparency]
+		- How
+			- "Just-in-time" transparency, e.g. Android permissions 
+			- Broader navigation tools to help consumers understand big data world
+		- Not being transparent can be devastating [opaque] [problem] [transparency]
+			- Customers get suspicious and avoid product
+			- Customers get *angry*
+			- The truth will come out eventually
+	- Transparency is hard [problem] [transparency]
+		- UI is hard, esp. on small sensors
+			- How do customer's know they're being recorded / analyzed?
+			- Can they choose not to be?
+			- What about innocent bystanders?
+		- We should find creative ways to tell users about data collection
+		- "Centralized interfaces" e.g. for IOT homes can have privacy settings
+- p.7
+	- Case study: credit scores [pre-big-data]
+		- Congress, FTC, and federal reserve studied credit scores, forced to be freely available
+		- Free credit scores have helped brokers, customers, etc.
+		- "Alternative scoring methods" have become popular, in all sorts of industries - loans, hiring, etc. [problem] [opaque]
+		- Don't fall entirely under oversight [problem]
+		- May be too complex / specialized / technical to enforce rules about implementation, esp. federal oversight [complex] [problem]
+		- A good approach may be to study effects of systems instead, e.g. discrimination metrics on system outputs [complex] [solution]
+		- “sunlight is said to be the best of disinfectants.” http://www.brandeis.edu/legacyfund/bio.html [transparency] [solution]
 
 ## https://iapp.org/news/a/algorithmic-transparency-examining-from-within-and-without/
-
 - More algorithms making decisions
-- White house released [big data report](https://www.whitehouse.gov/sites/default/files/docs/big_data_privacy_report_may_1_2014.pdf)
-- FTC released [data broker report](https://www.ftc.gov/news-events/press-releases/2014/05/ftc-recommends-congress-require-data-broker-industry-be-more)
-- Policymakers questioning ethics of public algorithms
-    - "[P]olicymakers ... have weighed in on the subject, frequently highlighting one of the most contentious topics raised by these studies: how to ensure that the increase in automated decisionmaking does not result in unfair, unethical, or discriminatory effects for consumers."
+- Reports
+    - White house released [big data report](https://www.whitehouse.gov/sites/default/files/docs/big_data_privacy_report_may_1_2014.pdf)
+    - FTC released [data broker report](https://www.ftc.gov/news-events/press-releases/2014/05/ftc-recommends-congress-require-data-broker-industry-be-more)
+- Policymakers questioning ethics of public algorithms [problem] [bias]
+    - "[P]olicymakers ... have weighed in on the subject, frequently highlighting one of the most contentious topics raised by these studies: how to ensure that the increase in automated decisionmaking does not result in unfair, unethical, or discriminatory effects for consumers." [quote]
 
 - Other reports produced on ethical data:
     - http://www.civilrights.org/press/2014/civil-rights-principles-big-data.html
@@ -58,16 +61,15 @@ http://nocookielaw.com/ - very interesting, failed privacy law
     - https://bigdata.fairness.io/
     - https://www.whitehouse.gov/blog/2015/02/06/economics-big-data-and-differential-pricing
     - https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-exclusion-understanding-issues/160106big-data-rpt.pdf
-- Calls for transparent algorithms
-    - This is hard
-        - Consumers / policymakers don't understand code
-        - System behavior is complex
-        - No real best-practices
+- Calls for transparent algorithms [transparency]
+    - This is hard [problem]
+        - Consumers / policymakers don't understand code [layman]
+        - System behavior is complex [complex]
+        - No real best-practices [best-practice]
 - FTC Comm. Julie Brill
-    - "Brill called on companies using scoring models to “themselves do more to determine whether their own data analytics result in unfair, unethical, or discriminatory effects on consumers,” noting that this does not displace the need for transparency around data collection, and, in "addition to scrutinizing their own practices, companies can provide consumers with creative UIs to give consumers more meaningful, usable access to their data.""
-- Need work from companies, legislators, and FTC / etc.
+    - "Brill called on companies using scoring models to “themselves do more to determine whether their own data analytics result in unfair, unethical, or discriminatory effects on consumers,” noting that this does not displace the need for transparency around data collection, and, in "addition to scrutinizing their own practices, companies can provide consumers with creative UIs to give consumers more meaningful, usable access to their data."" [quote]
+- Need work from companies, legislators, and FTC / etc. [solution] [except-not-really]
 - FTC existing laws report https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-exclusion-understanding-issues/160106big-data-rpt.pdf
-
 
 # File: Big Data - A tool for inclusion or exc... - Big Data - A tool for inclusion or exclusion - Understanding the issues (FTC Report).pdf
 * https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-exclusion-understanding-issues/160106big-data-rpt.pdf
