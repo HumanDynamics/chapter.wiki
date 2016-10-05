@@ -47,7 +47,7 @@ https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-ex
 - White house released [big data report](https://www.whitehouse.gov/sites/default/files/docs/big_data_privacy_report_may_1_2014.pdf)
 - FTC released [data broker report](https://www.ftc.gov/news-events/press-releases/2014/05/ftc-recommends-congress-require-data-broker-industry-be-more)
 - Policymakers questioning ethics of public algorithms
-    - [P]olicymakers ... have weighed in on the subject, frequently highlighting one of the most contentious topics raised by these studies: how to ensure that the increase in automated decisionmaking does not result in unfair, unethical, or discriminatory effects for consumers.
+    - "[P]olicymakers ... have weighed in on the subject, frequently highlighting one of the most contentious topics raised by these studies: how to ensure that the increase in automated decisionmaking does not result in unfair, unethical, or discriminatory effects for consumers."
 
 - Other reports produced on ethical data:
     - http://www.civilrights.org/press/2014/civil-rights-principles-big-data.html
@@ -61,7 +61,7 @@ https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-ex
         - System behavior is complex
         - No real best-practices
 - FTC Comm. Julie Brill
-    - Brill called on companies using scoring models to “themselves do more to determine whether their own data analytics result in unfair, unethical, or discriminatory effects on consumers,” noting that this does not displace the need for transparency around data collection, and, in "addition to scrutinizing their own practices, companies can provide consumers with creative UIs to give consumers more meaningful, usable access to their data."
+    - "Brill called on companies using scoring models to “themselves do more to determine whether their own data analytics result in unfair, unethical, or discriminatory effects on consumers,” noting that this does not displace the need for transparency around data collection, and, in "addition to scrutinizing their own practices, companies can provide consumers with creative UIs to give consumers more meaningful, usable access to their data.""
 - Need work from companies, legislators, and FTC / etc.
 - FTC existing laws report https://www.ftc.gov/system/files/documents/reports/big-data-tool-inclusion-or-exclusion-understanding-issues/160106big-data-rpt.pdf
 
